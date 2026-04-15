@@ -28,4 +28,9 @@ public class ContactController {
         emailService.sendEmail(request);
         return "Email sent successfully!";
     }
+    @GetMapping("/msg")
+    public String sendContact() {
+       
+        return "Email sent successfully!";
+    }
 }
